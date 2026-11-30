@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-11-30T15:01:07Z",
+  "guncelleme": "2026-11-30T15:50:14Z",
   "son_tarama": {
-    "zaman": "2026-11-30T15:01:07Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-11-30T15:50:11Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-11-30",
-    "cagri": 0,
+    "cagri": 1,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-11-30T15:50:13Z",
+      "baslik": "Tony Stark Visits Peter Parker in Queens | Captain America: Civil War | Official Clip",
+      "link": "https://www.youtube.com/watch?v=A6TCG0JtGL8",
+      "kategori": "film",
+      "sebep": "Video, Captain America: Civil War filminden resmi bir klip olup Marvel evreniyle doğrudan ilgilidir ve film sinematiğini içerir.",
+      "shorts": false
+    },
     {
       "zaman": "2026-11-28T04:01:02Z",
       "baslik": "ATEEZ (Seonghwa, Yunho, Yeosang) Marvel Rivals Collaboration | \"Doomsday\" Reveal",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Marvel Entertainment kanalında yayımlanan, Ant-Man filminden resmi bir sahne klibidir ve Marvel evreniyle doğrudan ilgilidir.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-11-18T20:01:01Z",
-      "baslik": "In one month, return together for Avengers: Doomsday.",
-      "link": "https://www.youtube.com/shorts/m5UXf0zQn5A",
-      "kategori": "film",
-      "sebep": "Video, Marvel evreniyle ilgili Avengers: Doomsday filminin tanıtım kliplerinden biri olup 18 Aralık'ta vizyona girecek filmi duyurmaktadır.",
-      "shorts": true
     }
   ]
 }
