@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-11-30T17:01:03Z",
+  "guncelleme": "2026-11-30T18:01:03Z",
   "son_tarama": {
-    "zaman": "2026-11-30T17:01:02Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-11-30T18:00:57Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-11-30",
-    "cagri": 1,
+    "cagri": 2,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-11-30T18:01:03Z",
+      "baslik": "The Game is On Across the Galaxy! | New Star-Lord Costume Reveal | #MarvelRivals",
+      "link": "https://www.youtube.com/shorts/u_m2PuJVJBI",
+      "kategori": "game",
+      "sebep": "Resmi Marvel Rivals kanalına ait, yeni Star-Lord kostümünü tanıtan ve \"The Game is On Across the Galaxy\" başlığıyla sinematik bir oyun fragmanı niteliğinde görünen bir video.",
+      "shorts": true
+    },
     {
       "zaman": "2026-11-30T15:50:13Z",
       "baslik": "Tony Stark Visits Peter Parker in Queens | Captain America: Civil War | Official Clip",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Video, Marvel Animation'ın X-Men '97 dizisinden Jean Grey'in Phoenix Gücü'nü kullandığı bir sahneyi gösteren resmi Marvel sinematik kliğidir.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-11-18T20:01:03Z",
-      "baslik": "Ant-Man VS Yellowjacket - Toy Train Fight | Ant-Man | Official Clip",
-      "link": "https://www.youtube.com/watch?v=PtYHtRfqRJE",
-      "kategori": "film",
-      "sebep": "Marvel Entertainment kanalında yayımlanan, Ant-Man filminden resmi bir sahne klibidir ve Marvel evreniyle doğrudan ilgilidir.",
-      "shorts": false
     }
   ]
 }
