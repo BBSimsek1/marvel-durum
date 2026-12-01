@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-01T22:01:07Z",
+  "guncelleme": "2026-12-01T23:01:09Z",
   "son_tarama": {
-    "zaman": "2026-12-01T22:01:04Z",
-    "yeni_video": 0,
+    "zaman": "2026-12-01T23:01:04Z",
+    "yeni_video": 1,
     "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-01",
-    "cagri": 5,
+    "cagri": 6,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-01T23:01:07Z",
+      "baslik": "the Merc with a Mouth and the Best There Is",
+      "link": "https://www.youtube.com/shorts/tP0yqGTukIE",
+      "kategori": "film",
+      "sebep": "Video, Marvel Entertainment kanalında yayımlanan ve Deadpool & Wolverine filmini tanıtan bir Marvel film klibi/fragmanıdır.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-01T16:01:10Z",
       "baslik": "Jean Grey Awakens as the Phoenix VS Mr. Sinister | X-Men '97 | Official Clip",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Video, Captain America: Civil War filminden Tony Stark ile Peter Parker arasındaki bir sahneyi içeren resmi Marvel film kliplerinden biri.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-11-20T16:01:04Z",
-      "baslik": "Human Torch Learns Silver Surfer's Backstory | The Fantastic Four: First Steps | Official Clip",
-      "link": "https://www.youtube.com/watch?v=nAtnCBE5XyE",
-      "kategori": "film",
-      "sebep": "Video, Marvel Studios'un The Fantastic Four: First Steps filminden resmi bir sinematik klip olup Marvel evreniyle doğrudan ilgilidir.",
-      "shorts": false
     }
   ]
 }
