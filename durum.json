@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-02T17:01:07Z",
+  "guncelleme": "2026-12-02T18:01:10Z",
   "son_tarama": {
-    "zaman": "2026-12-02T17:01:04Z",
-    "yeni_video": 0,
-    "claude_cagri": 1,
+    "zaman": "2026-12-02T18:01:01Z",
+    "yeni_video": 2,
+    "claude_cagri": 2,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-02",
-    "cagri": 4,
+    "cagri": 6,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,22 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-02T18:01:09Z",
+      "baslik": "Festive Throwback | Anniversary Festive Throwback Return Trailer | #MarvelRivals",
+      "link": "https://www.youtube.com/shorts/inXNuNrcUVE",
+      "kategori": "game",
+      "sebep": "Video, Marvel Rivals oyununun resmi kanalında yayımlanmış, yıl dönümü etkinliğinin dönüşünü tanıtan sinematik bir oyun fragmanıdır; sıradan oynanış, canlı yayın veya yalnızca yama notu tanıtımı değildir.",
+      "shorts": true
+    },
+    {
+      "zaman": "2026-12-02T18:01:05Z",
+      "baslik": "\"Show Wakanda who you are.\"",
+      "link": "https://www.youtube.com/shorts/RtpoT1bt-Fs",
+      "kategori": "film",
+      "sebep": "Video, Marvel'ın resmi kanalında yayımlanmış, Black Panther: Wakanda Forever filminin tanıtımını yapan bir film fragmanı veya promosyon sinematiğidir.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-02T16:01:03Z",
       "baslik": "Queen Ramonda's Monologue to General Okoye | Black Panther: Wakanda Forever | Official Clip",
@@ -188,22 +204,6 @@
       "kategori": "game",
       "sebep": "Marvel Rivals oyununun yeni Scarlet Witch kostümünü tanıtan, sinematik bir oyun fragmanı niteliğinde bir video.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-11-23T15:00:08Z",
-      "baslik": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
-      "link": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
-      "kategori": "film",
-      "sebep": "Video, Marvel evrenindeki Avengers: Doomsday filminin resmi final fragmanıdır.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-11-23T15:00:07Z",
-      "baslik": "Avengers: Doomsday | Final Trailer | In UK Cinemas December 16",
-      "link": "https://www.youtube.com/watch?v=hGaXQ8L_Z28",
-      "kategori": "film",
-      "sebep": "Video, Marvel evrenindeki Avengers: Doomsday filminin final fragmanıdır ve Marvel evreniyle doğrudan ilgilidir.",
-      "shorts": false
     }
   ]
 }
