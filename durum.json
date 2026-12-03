@@ -1,8 +1,8 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-03T20:01:05Z",
+  "guncelleme": "2026-12-03T21:01:03Z",
   "son_tarama": {
-    "zaman": "2026-12-03T20:01:00Z",
+    "zaman": "2026-12-03T21:00:58Z",
     "yeni_video": 1,
     "claude_cagri": 2,
     "bekleyen": 0,
@@ -10,7 +10,7 @@
   },
   "kullanim": {
     "tarih": "2026-12-03",
-    "cagri": 5,
+    "cagri": 7,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-03T21:01:01Z",
+      "baslik": "Avengers: Doomsday | In Theaters December 18",
+      "link": "https://www.youtube.com/shorts/zilOvePz6wI",
+      "kategori": "film",
+      "sebep": "Video, Marvel Entertainment kanalında yayımlanmış, 18 Aralık'ta vizyona girecek Avengers: Doomsday filmini tanıtan bir fragman/özel görüntü niteliğinde.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-03T20:01:03Z",
       "baslik": "The countdown to Doom continues",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Video, Marvel Sinematik Evreni filmlerinden ve dizilerinden tatille ilgili sahnelerin bir derlemesi olup Disney+ yayınını tanıtan sinematik bir içeriktir.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-11-23T23:01:05Z",
-      "baslik": "To me, my X-Men.",
-      "link": "https://www.youtube.com/shorts/UKAq31cLPfk",
-      "kategori": "film",
-      "sebep": "Video, Marvel'ın resmi kanalında yayınlanan Avengers: Doomsday filminin final fragmanıdır.",
-      "shorts": true
     }
   ]
 }
