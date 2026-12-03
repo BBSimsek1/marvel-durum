@@ -1,8 +1,8 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-03T17:01:06Z",
+  "guncelleme": "2026-12-03T18:01:06Z",
   "son_tarama": {
-    "zaman": "2026-12-03T17:01:03Z",
+    "zaman": "2026-12-03T18:01:01Z",
     "yeni_video": 1,
     "claude_cagri": 1,
     "bekleyen": 0,
@@ -10,7 +10,7 @@
   },
   "kullanim": {
     "tarih": "2026-12-03",
-    "cagri": 2,
+    "cagri": 3,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-03T18:01:06Z",
+      "baslik": "Living on stolen time.",
+      "link": "https://www.youtube.com/shorts/lWPGdDcWFX4",
+      "kategori": "film",
+      "sebep": "Açıklamada Avengers: Doomsday'in 15 gün içinde vizyona gireceği belirtiliyor ve video bu filmin tanıtım amaçlı bir kliplerine benziyor.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-03T17:01:06Z",
       "baslik": "Marvel’s Iron Man | Official Reveal Trailer",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/No2_BuDih20",
       "kategori": "film",
       "sebep": "Video, Marvel Entertainment kanalında yayımlanan Avengers: Doomsday filminin resmi final fragmanıdır.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-11-23T22:00:55Z",
-      "baslik": "Let’s get started.",
-      "link": "https://www.youtube.com/shorts/0r56zgXq940",
-      "kategori": "film",
-      "sebep": "Video, Marvel evreninden Avengers: Doomsday filminin final fragmanıdır.",
       "shorts": true
     }
   ]
