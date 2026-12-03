@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-03T19:01:03Z",
+  "guncelleme": "2026-12-03T20:01:05Z",
   "son_tarama": {
-    "zaman": "2026-12-03T19:01:02Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-03T20:01:00Z",
+    "yeni_video": 1,
+    "claude_cagri": 2,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-03",
-    "cagri": 3,
+    "cagri": 5,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-03T20:01:03Z",
+      "baslik": "The countdown to Doom continues",
+      "link": "https://www.youtube.com/shorts/HqSn586tYg8",
+      "kategori": "film",
+      "sebep": "Video, Dec 18'de vizyona girecek Marvel Studios filmi Avengers: Doomsday'in geri sayım tanıtım klibi niteliğinde bir film fragmanı/tanıtımıdır.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-03T18:01:06Z",
       "baslik": "Living on stolen time.",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/UKAq31cLPfk",
       "kategori": "film",
       "sebep": "Video, Marvel'ın resmi kanalında yayınlanan Avengers: Doomsday filminin final fragmanıdır.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-11-23T22:00:56Z",
-      "baslik": "“Put aside your petty squabbles.”",
-      "link": "https://www.youtube.com/shorts/No2_BuDih20",
-      "kategori": "film",
-      "sebep": "Video, Marvel Entertainment kanalında yayımlanan Avengers: Doomsday filminin resmi final fragmanıdır.",
       "shorts": true
     }
   ]
