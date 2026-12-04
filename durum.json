@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-04T21:01:06Z",
+  "guncelleme": "2026-12-04T22:01:02Z",
   "son_tarama": {
-    "zaman": "2026-12-04T21:01:03Z",
-    "yeni_video": 0,
-    "claude_cagri": 1,
+    "zaman": "2026-12-04T22:00:57Z",
+    "yeni_video": 1,
+    "claude_cagri": 2,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-04",
-    "cagri": 8,
+    "cagri": 10,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-04T22:01:02Z",
+      "baslik": "Location found.",
+      "link": "https://www.youtube.com/shorts/oA5oL-KAglA",
+      "kategori": "film",
+      "sebep": "Marvel Entertainment kanalında, #SpiderVerse etiketiyle yayımlanmış, Spider-Man: Across the Spider-Verse filmini tanıtan bir teaser/fragman gibi görünüyor; yalnızca başlık ve açıklamaya dayanarak değerlendirildi.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-04T16:01:08Z",
       "baslik": "Turn Your Volume All the Way Up for “Doomsday”! | ATEEZ (Seonghwa, Yunho, Yeosang) & Marvel Rivals",
@@ -196,14 +204,6 @@
       "kategori": "game",
       "sebep": "Video, Marvel evreniyle bağlantılı Marvel Rivals oyununun yeni harita tanıtım fragmanı olduğu için oyun fragmanı kategorisine girmektedir.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-11-24T17:01:05Z",
-      "baslik": "Incursion Point | Map Reveal Trailer | Marvel Rivals",
-      "link": "https://www.youtube.com/watch?v=0oOipRDIynI",
-      "kategori": "game",
-      "sebep": "Video, Marvel Rivals oyununun \"Incursion Point\" haritasını tanıtan resmi bir oyun fragmanıdır.",
-      "shorts": false
     }
   ]
 }
