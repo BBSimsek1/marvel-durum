@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-04T15:07:35Z",
+  "guncelleme": "2026-12-04T16:01:08Z",
   "son_tarama": {
-    "zaman": "2026-12-04T15:07:35Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-04T16:01:04Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-04",
-    "cagri": 1,
+    "cagri": 2,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-04T16:01:08Z",
+      "baslik": "Turn Your Volume All the Way Up for “Doomsday”! | ATEEZ (Seonghwa, Yunho, Yeosang) & Marvel Rivals",
+      "link": "https://www.youtube.com/shorts/FrX0UQZmyYA",
+      "kategori": "game",
+      "sebep": "Video, Marvel Rivals'ın resmi kanalında yayımlanan, oyun karakterlerini ATEEZ'in müziğiyle birleştiren bir tanıtım sinematiği niteliğinde; sıradan oynanış, canlı yayın veya yama notu değil.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-03T21:01:01Z",
       "baslik": "Avengers: Doomsday | In Theaters December 18",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/watch?v=0oOipRDIynI",
       "kategori": "game",
       "sebep": "Video, Marvel Rivals oyununun \"Incursion Point\" haritasını tanıtan resmi bir oyun fragmanıdır.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-11-24T17:01:03Z",
-      "baslik": "Celebrate the Holidays with Marvel | Compilation",
-      "link": "https://www.youtube.com/watch?v=Y_p_e0n2yuI",
-      "kategori": "film",
-      "sebep": "Video, Marvel Sinematik Evreni filmlerinden ve dizilerinden tatille ilgili sahnelerin bir derlemesi olup Disney+ yayınını tanıtan sinematik bir içeriktir.",
       "shorts": false
     }
   ]
