@@ -1,8 +1,8 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-06T16:01:00Z",
+  "guncelleme": "2026-12-06T17:01:01Z",
   "son_tarama": {
-    "zaman": "2026-12-06T16:00:54Z",
+    "zaman": "2026-12-06T17:00:56Z",
     "yeni_video": 1,
     "claude_cagri": 1,
     "bekleyen": 0,
@@ -10,7 +10,7 @@
   },
   "kullanim": {
     "tarih": "2026-12-06",
-    "cagri": 1,
+    "cagri": 2,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-06T17:01:01Z",
+      "baslik": "Second Anniversary Celebration MV | \"Doomsday\" | Marvel Rivals",
+      "link": "https://www.youtube.com/watch?v=Jyux5u-2XL8",
+      "kategori": "game",
+      "sebep": "Video, Marvel Rivals'ın ikinci yıl dönümü için hazırlanmış resmi tanıtım müzik videosu olup oyunun sinematik tanıtım içeriği niteliğinde.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-06T16:00:59Z",
       "baslik": "Turns out...he actually can fight.",
@@ -196,14 +204,6 @@
       "kategori": "game",
       "sebep": "Video, Marvel Rivals oyununa eklenen Ghostworks Arcade alanının sinematik tanıtım fragmanıdır; düz bir oynanış, canlı yayın veya yama notu videosu değildir.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-11-24T18:01:01Z",
-      "baslik": "Put your best plans to work and claim every prize! | Van Dyne: Idea Matrix Trailer | #MarvelRivals",
-      "link": "https://www.youtube.com/shorts/QJ6c-6szRU4",
-      "kategori": "game",
-      "sebep": "Video, Marvel Rivals oyununun Van Dyne karakteri için hazırlanmış resmi fragman/sinematik tanıtımdır, sıradan oynanış veya yama notu içeriği değildir.",
-      "shorts": true
     }
   ]
 }
