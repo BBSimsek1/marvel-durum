@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-06T15:00:58Z",
+  "guncelleme": "2026-12-06T16:01:00Z",
   "son_tarama": {
-    "zaman": "2026-12-06T15:00:57Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-06T16:00:54Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-06",
-    "cagri": 0,
+    "cagri": 1,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-06T16:00:59Z",
+      "baslik": "Turns out...he actually can fight.",
+      "link": "https://www.youtube.com/shorts/GPqA7hsylTE",
+      "kategori": "film",
+      "sebep": "Video, Shang-Chi and the Legend of the Ten Rings filminin dövüş sahnesini öne çıkaran bir Marvel tanıtım klibi gibi görünüyor.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-05T16:01:04Z",
       "baslik": "What do you want with the Multiverse?",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/QJ6c-6szRU4",
       "kategori": "game",
       "sebep": "Video, Marvel Rivals oyununun Van Dyne karakteri için hazırlanmış resmi fragman/sinematik tanıtımdır, sıradan oynanış veya yama notu içeriği değildir.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-11-24T18:00:59Z",
-      "baslik": "Johnny Storm Confronts the Silver Surfer 👀",
-      "link": "https://www.youtube.com/shorts/9lsjLsQWEBE",
-      "kategori": "film",
-      "sebep": "Video, Marvel Studios'un The Fantastic Four: First Steps filminden bir sahne tanıtımı niteliğinde olup Marvel evreniyle doğrudan ilgilidir.",
       "shorts": true
     }
   ]
