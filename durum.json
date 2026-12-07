@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-07T08:01:06Z",
+  "guncelleme": "2026-12-07T09:01:12Z",
   "son_tarama": {
-    "zaman": "2026-12-07T08:01:06Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-07T09:01:08Z",
+    "yeni_video": 2,
+    "claude_cagri": 2,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-07",
-    "cagri": 0,
+    "cagri": 2,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,22 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-07T09:01:11Z",
+      "baslik": "Spider-Man: Beyond the Spider-Verse | Official Trailer",
+      "link": "https://www.youtube.com/watch?v=mhqmZsCiAEA",
+      "kategori": "film",
+      "sebep": "Video, Marvel evrenine ait Spider-Man: Beyond the Spider-Verse filminin resmi fragmanıdır.",
+      "shorts": false
+    },
+    {
+      "zaman": "2026-12-07T09:01:10Z",
+      "baslik": "Spider-Man: Beyond the Spider-Verse | Official Trailer",
+      "link": "https://www.youtube.com/shorts/byAL63Y1H94",
+      "kategori": "film",
+      "sebep": "Video, Marvel evrenine ait Spider-Man: Beyond the Spider-Verse animasyon filminin resmi fragmanıdır.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-06T17:01:01Z",
       "baslik": "Second Anniversary Celebration MV | \"Doomsday\" | Marvel Rivals",
@@ -188,22 +204,6 @@
       "kategori": "other",
       "sebep": "Video, Marvel Television'ın Disney+ dizisi Agatha All Along'un resmi kanaldan yayımlanan bir sahne sinematiği/tanıtım klibi; film veya oyun değil, dizi kategorisinde.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-11-24T19:01:01Z",
-      "baslik": "A New Kind of Fun Is Opening in Times Square | Ghostworks Arcade Reveal | #MarvelRivals",
-      "link": "https://www.youtube.com/shorts/c4q3aIrV2RA",
-      "kategori": "game",
-      "sebep": "Video, Marvel Rivals oyunundaki Ghostworks Arcade mekânının tanıtım fragmanı niteliğinde bir reveal videosu gibi görünüyor, ancak açıklama boş olduğu için kesin bir değerlendirme yapılamıyor.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-11-24T19:00:57Z",
-      "baslik": "A New Kind of Fun Is Opening in Times Square | Ghostworks Arcade Reveal | Marvel Rivals",
-      "link": "https://www.youtube.com/watch?v=8VK6tmpKer4",
-      "kategori": "game",
-      "sebep": "Video, Marvel Rivals oyununa eklenen Ghostworks Arcade alanının sinematik tanıtım fragmanıdır; düz bir oynanış, canlı yayın veya yama notu videosu değildir.",
-      "shorts": false
     }
   ]
 }
