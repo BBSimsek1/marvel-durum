@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-07T17:01:05Z",
+  "guncelleme": "2026-12-07T18:01:03Z",
   "son_tarama": {
-    "zaman": "2026-12-07T17:01:04Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-07T18:01:01Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-07",
-    "cagri": 3,
+    "cagri": 4,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-07T18:01:02Z",
+      "baslik": "Avengers: Doomsday | Official Clip: “Thor & Steve”",
+      "link": "https://www.youtube.com/watch?v=Grd_L0JjeOk",
+      "kategori": "film",
+      "sebep": "Video, Marvel Entertainment kanalında yayınlanan Avengers: Doomsday filminin resmi klibi olup Marvel evreniyle ilgili bir film tanıtım sinematiğidir.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-07T09:01:11Z",
       "baslik": "Spider-Man: Beyond the Spider-Verse | Official Trailer",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/0qrrDojG7jw",
       "kategori": "game",
       "sebep": "Video, Marvel Rivals oyununun ATEEZ iş birliğini duyuran \"Doomsday\" reveal fragmanı niteliğinde olup oynanış, canlı yayın veya yama notu değil.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-11-26T16:01:05Z",
-      "baslik": "\"There's a boy. He's gonna drown.\"",
-      "link": "https://www.youtube.com/shorts/WtwlZF2e5mo",
-      "kategori": "other",
-      "sebep": "Video, Marvel Television'ın Disney+ dizisi Agatha All Along'un resmi kanaldan yayımlanan bir sahne sinematiği/tanıtım klibi; film veya oyun değil, dizi kategorisinde.",
       "shorts": true
     }
   ]
