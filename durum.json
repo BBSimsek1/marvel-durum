@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-08T17:01:04Z",
+  "guncelleme": "2026-12-08T18:01:13Z",
   "son_tarama": {
-    "zaman": "2026-12-08T17:01:04Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-08T18:01:04Z",
+    "yeni_video": 2,
+    "claude_cagri": 4,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-08",
-    "cagri": 7,
+    "cagri": 11,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,22 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08T18:01:12Z",
+      "baslik": "Dracula: Lord of Darkness | Character Reveal Trailer | #MarvelRivals",
+      "link": "https://www.youtube.com/shorts/dO87bafAnKc",
+      "kategori": "game",
+      "sebep": "Marvel Rivals oyununun resmi kanalında yayımlanan, yeni bir karakteri (Dracula) tanıtan bir oyun fragmanıdır, sıradan oynanış videosu değildir.",
+      "shorts": true
+    },
+    {
+      "zaman": "2026-12-08T18:01:10Z",
+      "baslik": "Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
+      "link": "https://www.youtube.com/watch?v=qYObbMEqybE",
+      "kategori": "game",
+      "sebep": "Video, Marvel Rivals oyununun Dracula karakterini tanıtan bir sinematik fragman olduğu için Marvel oyunu tanıtımı kapsamına giriyor.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-08T16:01:06Z",
       "baslik": "Best of Professor X and Magneto | X-Men '97 | Compilation",
@@ -187,22 +203,6 @@
       "link": "https://www.youtube.com/shorts/tP0yqGTukIE",
       "kategori": "film",
       "sebep": "Video, Marvel Entertainment kanalında yayımlanan ve Deadpool & Wolverine filmini tanıtan bir Marvel film klibi/fragmanıdır.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-01T16:01:10Z",
-      "baslik": "Jean Grey Awakens as the Phoenix VS Mr. Sinister | X-Men '97 | Official Clip",
-      "link": "https://www.youtube.com/watch?v=5KjgzYgUyvQ",
-      "kategori": "film",
-      "sebep": "Video, Marvel Animation'ın X-Men '97 dizisinden resmi bir sinematik sahne klibidir ve Marvel evrenine ait bir görsel anlatım içerir.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-11-30T18:01:03Z",
-      "baslik": "The Game is On Across the Galaxy! | New Star-Lord Costume Reveal | #MarvelRivals",
-      "link": "https://www.youtube.com/shorts/u_m2PuJVJBI",
-      "kategori": "game",
-      "sebep": "Resmi Marvel Rivals kanalına ait, yeni Star-Lord kostümünü tanıtan ve \"The Game is On Across the Galaxy\" başlığıyla sinematik bir oyun fragmanı niteliğinde görünen bir video.",
       "shorts": true
     }
   ]
