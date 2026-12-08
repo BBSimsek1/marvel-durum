@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-08T21:01:09Z",
+  "guncelleme": "2026-12-08T22:01:09Z",
   "son_tarama": {
-    "zaman": "2026-12-08T21:00:57Z",
+    "zaman": "2026-12-08T22:01:03Z",
     "yeni_video": 1,
-    "claude_cagri": 4,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-08",
-    "cagri": 21,
+    "cagri": 22,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08T22:01:08Z",
+      "baslik": "Doom is here.",
+      "link": "https://www.youtube.com/shorts/4URxYUR3zus",
+      "kategori": "film",
+      "sebep": "Video, \"Avengers: Doomsday\" filmine ait \"Doom is here.\" başlıklı bir tanıtım klibi gibi görünüyor, ancak açıklamada etkinlik katılımı da belirtildiği için kesin bir sınıflandırma yapılamıyor.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-08T21:01:08Z",
       "baslik": "Natasha Dances With Danger and Grace! | Black Widow's New Costume Reveal | #MarvelRivals",
@@ -196,14 +204,6 @@
       "kategori": "game",
       "sebep": "Video, Marvel's Iron Man adlı oyunun resmi tanıtım (reveal) fragmanıdır; oynanış kaydı, canlı yayın, yama notu veya sosyal medya klibi değildir.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-12-02T18:01:09Z",
-      "baslik": "Festive Throwback | Anniversary Festive Throwback Return Trailer | #MarvelRivals",
-      "link": "https://www.youtube.com/shorts/inXNuNrcUVE",
-      "kategori": "game",
-      "sebep": "Video, Marvel Rivals oyununun resmi kanalında yayımlanmış, yıl dönümü etkinliğinin dönüşünü tanıtan sinematik bir oyun fragmanıdır; sıradan oynanış, canlı yayın veya yalnızca yama notu tanıtımı değildir.",
-      "shorts": true
     }
   ]
 }
