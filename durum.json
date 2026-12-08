@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-08T15:01:09Z",
+  "guncelleme": "2026-12-08T16:01:07Z",
   "son_tarama": {
-    "zaman": "2026-12-08T15:01:08Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-08T16:01:03Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-08",
-    "cagri": 5,
+    "cagri": 6,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08T16:01:06Z",
+      "baslik": "Best of Professor X and Magneto | X-Men '97 | Compilation",
+      "link": "https://www.youtube.com/watch?v=NjJLxaiN7pY",
+      "kategori": "film",
+      "sebep": "Marvel'ın resmi kanalında yayınlanan, X-Men '97 animasyon dizisinin 1. ve 2. sezonlarından sahneleri bir araya getiren tanıtıcı bir derlemedir.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-08T04:01:03Z",
       "baslik": "Avengers: Doomsday | In Theaters December 18",
@@ -196,14 +204,6 @@
       "kategori": "game",
       "sebep": "Resmi Marvel Rivals kanalına ait, yeni Star-Lord kostümünü tanıtan ve \"The Game is On Across the Galaxy\" başlığıyla sinematik bir oyun fragmanı niteliğinde görünen bir video.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-11-30T15:50:13Z",
-      "baslik": "Tony Stark Visits Peter Parker in Queens | Captain America: Civil War | Official Clip",
-      "link": "https://www.youtube.com/watch?v=A6TCG0JtGL8",
-      "kategori": "film",
-      "sebep": "Video, Captain America: Civil War filminden resmi bir klip olup Marvel evreniyle doğrudan ilgilidir ve film sinematiğini içerir.",
-      "shorts": false
     }
   ]
 }
