@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-08T18:01:13Z",
+  "guncelleme": "2026-12-08T19:01:09Z",
   "son_tarama": {
-    "zaman": "2026-12-08T18:01:04Z",
+    "zaman": "2026-12-08T19:01:02Z",
     "yeni_video": 2,
-    "claude_cagri": 4,
+    "claude_cagri": 3,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-08",
-    "cagri": 11,
+    "cagri": 14,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,22 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08T19:01:09Z",
+      "baslik": "The Lord of Vampires Arrives in Dark Armor! | Dracula's New Costume Reveal | #MarvelRivals",
+      "link": "https://www.youtube.com/shorts/ClTztD3aKZs",
+      "kategori": "game",
+      "sebep": "Resmi Marvel Rivals kanalına ait, Dracula'nın yeni kostümünü dramatik bir sinematik havayla tanıtan bir oyun fragmanı niteliğinde.",
+      "shorts": true
+    },
+    {
+      "zaman": "2026-12-08T19:01:06Z",
+      "baslik": "Avengers: Doomsday | Official Clip \"We've Got Trust Issues\"",
+      "link": "https://www.youtube.com/watch?v=qfp8ZMglYvQ",
+      "kategori": "film",
+      "sebep": "Video, Marvel evrenine ait Avengers: Doomsday filminin resmi sinematik klibini tanıtıyor.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-08T18:01:12Z",
       "baslik": "Dracula: Lord of Darkness | Character Reveal Trailer | #MarvelRivals",
@@ -187,22 +203,6 @@
       "link": "https://www.youtube.com/shorts/RtpoT1bt-Fs",
       "kategori": "film",
       "sebep": "Video, Marvel'ın resmi kanalında yayımlanmış, Black Panther: Wakanda Forever filminin tanıtımını yapan bir film fragmanı veya promosyon sinematiğidir.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-02T16:01:03Z",
-      "baslik": "Queen Ramonda's Monologue to General Okoye | Black Panther: Wakanda Forever | Official Clip",
-      "link": "https://www.youtube.com/watch?v=tO-2aKB5GK4",
-      "kategori": "film",
-      "sebep": "Video, Marvel Entertainment'ın resmi kanalında yayımlanan Black Panther: Wakanda Forever filminden bir sahne kliğidir.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-01T23:01:07Z",
-      "baslik": "the Merc with a Mouth and the Best There Is",
-      "link": "https://www.youtube.com/shorts/tP0yqGTukIE",
-      "kategori": "film",
-      "sebep": "Video, Marvel Entertainment kanalında yayımlanan ve Deadpool & Wolverine filmini tanıtan bir Marvel film klibi/fragmanıdır.",
       "shorts": true
     }
   ]
