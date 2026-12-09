@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-09T17:03:09Z",
+  "guncelleme": "2026-12-09T18:01:07Z",
   "son_tarama": {
-    "zaman": "2026-12-09T17:03:07Z",
-    "yeni_video": 0,
+    "zaman": "2026-12-09T18:01:02Z",
+    "yeni_video": 1,
     "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-09",
-    "cagri": 2,
+    "cagri": 3,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09T18:01:06Z",
+      "baslik": "Sam Wilson never gives up.",
+      "link": "https://www.youtube.com/shorts/43neutYXbkA",
+      "kategori": "film",
+      "sebep": "Marvel'ın resmi kanalında yayınlanan, Captain America: Brave New World filmini tanıtan bir Marvel film klibi/fragmanı.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-08T22:01:08Z",
       "baslik": "Doom is here.",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Açıklamada Avengers: Doomsday'in 15 gün içinde vizyona gireceği belirtiliyor ve video bu filmin tanıtım amaçlı bir kliplerine benziyor.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-12-03T17:01:06Z",
-      "baslik": "Marvel’s Iron Man | Official Reveal Trailer",
-      "link": "https://www.youtube.com/watch?v=qb2ngsLuFd8",
-      "kategori": "game",
-      "sebep": "Video, Marvel's Iron Man adlı oyunun resmi tanıtım (reveal) fragmanıdır; oynanış kaydı, canlı yayın, yama notu veya sosyal medya klibi değildir.",
-      "shorts": false
     }
   ]
 }
