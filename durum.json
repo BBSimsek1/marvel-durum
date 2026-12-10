@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-10T18:01:07Z",
+  "guncelleme": "2026-12-10T19:01:08Z",
   "son_tarama": {
-    "zaman": "2026-12-10T18:01:03Z",
-    "yeni_video": 0,
+    "zaman": "2026-12-10T19:01:02Z",
+    "yeni_video": 1,
     "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-10",
-    "cagri": 2,
+    "cagri": 3,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10T19:01:07Z",
+      "baslik": "Iman Vellani will return as Ms. Marvel in Avengers: Doomsday.",
+      "link": "https://www.youtube.com/shorts/8bhA4SeNt4I",
+      "kategori": "film",
+      "sebep": "Video, Marvel'ın resmi kanalından yayımlanmış, Avengers: Doomsday filmine ilişkin bir oyuncu kadro duyurusu/tanıtım içeriğidir; oynanış, canlı yayın veya yama notu değildir.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-09T18:01:06Z",
       "baslik": "Sam Wilson never gives up.",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/HqSn586tYg8",
       "kategori": "film",
       "sebep": "Video, Dec 18'de vizyona girecek Marvel Studios filmi Avengers: Doomsday'in geri sayım tanıtım klibi niteliğinde bir film fragmanı/tanıtımıdır.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-03T18:01:06Z",
-      "baslik": "Living on stolen time.",
-      "link": "https://www.youtube.com/shorts/lWPGdDcWFX4",
-      "kategori": "film",
-      "sebep": "Açıklamada Avengers: Doomsday'in 15 gün içinde vizyona gireceği belirtiliyor ve video bu filmin tanıtım amaçlı bir kliplerine benziyor.",
       "shorts": true
     }
   ]
