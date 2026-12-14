@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-14T17:01:14Z",
+  "guncelleme": "2026-12-14T18:01:12Z",
   "son_tarama": {
-    "zaman": "2026-12-14T17:01:11Z",
-    "yeni_video": 0,
+    "zaman": "2026-12-14T18:01:04Z",
+    "yeni_video": 1,
     "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-14",
-    "cagri": 2,
+    "cagri": 3,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14T18:01:10Z",
+      "baslik": "Bucky Brings a Metal Fist to Doomsday! | Winter Soldier's New Costume Reveal | #MarvelRivals",
+      "link": "https://www.youtube.com/shorts/XgaWdxLfkc4",
+      "kategori": "game",
+      "sebep": "Marvel Rivals resmi kanalından yayımlanan, Winter Soldier'ın yeni kostümünü sinematik bir tanıtımla gösteren oyun fragmanı niteliğinde bir video.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-14T16:01:08Z",
       "baslik": "Marvel Animation's Your Friendly Neighborhood Spider-Man Season 2 | Official Trailer",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/GPqA7hsylTE",
       "kategori": "film",
       "sebep": "Video, Shang-Chi and the Legend of the Ten Rings filminin dövüş sahnesini öne çıkaran bir Marvel tanıtım klibi gibi görünüyor.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-05T16:01:04Z",
-      "baslik": "What do you want with the Multiverse?",
-      "link": "https://www.youtube.com/shorts/n-pwusrlEyk",
-      "kategori": "film",
-      "sebep": "Video, Marvel'ın \"Doctor Strange in the Multiverse of Madness\" filminin tanıtım kliplerinden biri gibi görünüyor ve açıklamada filmin Disney+'ta yayınlandığı belirtiliyor.",
       "shorts": true
     }
   ]
