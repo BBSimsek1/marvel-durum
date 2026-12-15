@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-15T16:00:45Z",
+  "guncelleme": "2026-12-15T17:00:55Z",
   "son_tarama": {
-    "zaman": "2026-12-15T16:00:45Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-15T17:00:46Z",
+    "yeni_video": 1,
+    "claude_cagri": 2,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-15",
-    "cagri": 34,
+    "cagri": 36,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15T17:00:54Z",
+      "baslik": "Face the Doomsday | Claim Your Free Magneto Costume from the New Mode | #MarvelRivals",
+      "link": "https://www.youtube.com/shorts/Xjw-8E9EsLg",
+      "kategori": "game",
+      "sebep": "Kanal ve başlık, Marvel Rivals oyununun yeni modunu tanıtan bir fragman/sinematik gibi görünüyor, ancak açıklama boş olduğu ve içerik doğrudan incelenemediği için bu değerlendirme yalnızca başlığa dayanıyor.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-15T11:00:58Z",
       "baslik": "Alan Cumming Returns to Marvel as Nightcrawler in Avengers: Doomsday! | World Premiere",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Video, Marvel evrenine ait Avengers: Doomsday filminin resmi sinematik klibini tanıtıyor.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-12-08T18:01:12Z",
-      "baslik": "Dracula: Lord of Darkness | Character Reveal Trailer | #MarvelRivals",
-      "link": "https://www.youtube.com/shorts/dO87bafAnKc",
-      "kategori": "game",
-      "sebep": "Marvel Rivals oyununun resmi kanalında yayımlanan, yeni bir karakteri (Dracula) tanıtan bir oyun fragmanıdır, sıradan oynanış videosu değildir.",
-      "shorts": true
     }
   ]
 }
