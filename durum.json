@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-15T09:00:49Z",
+  "guncelleme": "2026-12-15T10:00:57Z",
   "son_tarama": {
-    "zaman": "2026-12-15T09:00:42Z",
-    "yeni_video": 0,
-    "claude_cagri": 2,
+    "zaman": "2026-12-15T10:00:43Z",
+    "yeni_video": 1,
+    "claude_cagri": 4,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-15",
-    "cagri": 25,
+    "cagri": 29,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15T10:00:56Z",
+      "baslik": "Channing Tatum Discusses What's in the Cards for Gambit in Avengers: Doomsday | World Premiere",
+      "link": "https://www.youtube.com/watch?v=xsoXyKaKtqc",
+      "kategori": "film",
+      "sebep": "Video, Avengers: Doomsday filminin dünya prömiyeri kapsamında Channing Tatum'un Gambit karakteri hakkında konuştuğu bir film tanıtım videosu.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-15T08:01:18Z",
       "baslik": "Vanessa Kirby on Sue Storm & Doctor Doom's History | Avengers: Doomsday World Premiere",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/watch?v=NjJLxaiN7pY",
       "kategori": "film",
       "sebep": "Marvel'ın resmi kanalında yayınlanan, X-Men '97 animasyon dizisinin 1. ve 2. sezonlarından sahneleri bir araya getiren tanıtıcı bir derlemedir.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-08T04:01:03Z",
-      "baslik": "Avengers: Doomsday | In Theaters December 18",
-      "link": "https://www.youtube.com/watch?v=iUmHyeNfcXo",
-      "kategori": "film",
-      "sebep": "Video, 18 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi tanıtım fragmanı niteliğinde olduğu için Marvel evreniyle ilgili bir film fragmanıdır.",
       "shorts": false
     }
   ]
