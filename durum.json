@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-15T03:01:03Z",
+  "guncelleme": "2026-12-15T04:01:10Z",
   "son_tarama": {
-    "zaman": "2026-12-15T03:01:02Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-15T04:00:53Z",
+    "yeni_video": 1,
+    "claude_cagri": 7,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-15",
-    "cagri": 0,
+    "cagri": 7,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15T04:01:09Z",
+      "baslik": "Welcome to the World Premiere of Avengers: Doomsday at the Intuit Dome!",
+      "link": "https://www.youtube.com/shorts/S8MVyrOQOIo",
+      "kategori": "film",
+      "sebep": "Video, Marvel filmi Avengers: Doomsday'in dünya prömiyerini konu alıyor ve film fragmanı veya sinematik içerik barındırma ihtimali taşıyor.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-14T18:01:10Z",
       "baslik": "Bucky Brings a Metal Fist to Doomsday! | Winter Soldier's New Costume Reveal | #MarvelRivals",
@@ -196,14 +204,6 @@
       "kategori": "game",
       "sebep": "Video, Marvel Rivals'ın ikinci yıl dönümü için hazırlanmış resmi tanıtım müzik videosu olup oyunun sinematik tanıtım içeriği niteliğinde.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-12-06T16:00:59Z",
-      "baslik": "Turns out...he actually can fight.",
-      "link": "https://www.youtube.com/shorts/GPqA7hsylTE",
-      "kategori": "film",
-      "sebep": "Video, Shang-Chi and the Legend of the Ten Rings filminin dövüş sahnesini öne çıkaran bir Marvel tanıtım klibi gibi görünüyor.",
-      "shorts": true
     }
   ]
 }
