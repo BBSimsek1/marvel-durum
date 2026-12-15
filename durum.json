@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-15T07:01:15Z",
+  "guncelleme": "2026-12-15T08:01:21Z",
   "son_tarama": {
-    "zaman": "2026-12-15T07:01:02Z",
-    "yeni_video": 1,
-    "claude_cagri": 4,
+    "zaman": "2026-12-15T08:01:02Z",
+    "yeni_video": 3,
+    "claude_cagri": 5,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-15",
-    "cagri": 18,
+    "cagri": 23,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,30 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15T08:01:18Z",
+      "baslik": "Vanessa Kirby on Sue Storm & Doctor Doom's History | Avengers: Doomsday World Premiere",
+      "link": "https://www.youtube.com/watch?v=CYX4KEQdFd8",
+      "kategori": "film",
+      "sebep": "Video, Avengers: Doomsday filmi için hazırlanmış bir tanıtım içeriği olup Vanessa Kirby'nin Sue Storm ve Doctor Doom'un çizgi roman geçmişini filmle ilişkilendirerek anlattığı bir Marvel film videosudur.",
+      "shorts": false
+    },
+    {
+      "zaman": "2026-12-15T08:01:13Z",
+      "baslik": "Tom Hiddleston Speaks to Loki's MCU Evolution | Avengers: Doomsday World Premiere",
+      "link": "https://www.youtube.com/watch?v=dN1fbubuq7Y",
+      "kategori": "film",
+      "sebep": "Video, Avengers: Doomsday filminin tanıtım amaçlı bir içeriği olup Tom Hiddleston'ın Loki'nin MCU'daki gelişimini özetlediği bir film röportajı/fragmanı niteliğinde.",
+      "shorts": false
+    },
+    {
+      "zaman": "2026-12-15T08:01:06Z",
+      "baslik": "Pedro Pascal On Bringing the Families & Heroes Together | Avengers: Doomsday World Premiere",
+      "link": "https://www.youtube.com/watch?v=aVarsZH7S7I",
+      "kategori": "film",
+      "sebep": "Video, Avengers: Doomsday filmi için Marvel'ın resmi kanalında yayınlanan, Pedro Pascal'ın katıldığı bir dünya prömiyeri tanıtım içeriğidir.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-15T07:01:08Z",
       "baslik": "Directors Anthony and Joe Russo Discuss Behind the Scenes of Avengers: Doomsday | World Premiere",
@@ -180,30 +204,6 @@
       "kategori": "film",
       "sebep": "Video, 18 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi tanıtım fragmanı niteliğinde olduğu için Marvel evreniyle ilgili bir film fragmanıdır.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-12-07T18:01:02Z",
-      "baslik": "Avengers: Doomsday | Official Clip: “Thor & Steve”",
-      "link": "https://www.youtube.com/watch?v=Grd_L0JjeOk",
-      "kategori": "film",
-      "sebep": "Video, Marvel Entertainment kanalında yayınlanan Avengers: Doomsday filminin resmi klibi olup Marvel evreniyle ilgili bir film tanıtım sinematiğidir.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-07T09:01:11Z",
-      "baslik": "Spider-Man: Beyond the Spider-Verse | Official Trailer",
-      "link": "https://www.youtube.com/watch?v=mhqmZsCiAEA",
-      "kategori": "film",
-      "sebep": "Video, Marvel evrenine ait Spider-Man: Beyond the Spider-Verse filminin resmi fragmanıdır.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-07T09:01:10Z",
-      "baslik": "Spider-Man: Beyond the Spider-Verse | Official Trailer",
-      "link": "https://www.youtube.com/shorts/byAL63Y1H94",
-      "kategori": "film",
-      "sebep": "Video, Marvel evrenine ait Spider-Man: Beyond the Spider-Verse animasyon filminin resmi fragmanıdır.",
-      "shorts": true
     }
   ]
 }
