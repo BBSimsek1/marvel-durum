@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-15T10:00:57Z",
+  "guncelleme": "2026-12-15T11:00:58Z",
   "son_tarama": {
-    "zaman": "2026-12-15T10:00:43Z",
-    "yeni_video": 1,
+    "zaman": "2026-12-15T11:00:48Z",
+    "yeni_video": 2,
     "claude_cagri": 4,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-15",
-    "cagri": 29,
+    "cagri": 33,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,22 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15T11:00:58Z",
+      "baslik": "Alan Cumming Returns to Marvel as Nightcrawler in Avengers: Doomsday! | World Premiere",
+      "link": "https://www.youtube.com/watch?v=dASp1X2KTMM",
+      "kategori": "film",
+      "sebep": "Video, Avengers: Doomsday filminden Alan Cumming'in Nightcrawler olarak dönüşünü gösteren resmi Marvel film klibi/fragmanıdır.",
+      "shorts": false
+    },
+    {
+      "zaman": "2026-12-15T11:00:53Z",
+      "baslik": "Winston Duke's M'Baku Returns as King of Wakanda | Avengers: Doomsday World Premiere",
+      "link": "https://www.youtube.com/watch?v=F5QuTR9K9Mo",
+      "kategori": "film",
+      "sebep": "Video, Avengers: Doomsday filmi için Marvel'ın resmi yayınladığı, Winston Duke'un M'Baku karakterini tanıtan bir film klibidir.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-15T10:00:56Z",
       "baslik": "Channing Tatum Discusses What's in the Cards for Gambit in Avengers: Doomsday | World Premiere",
@@ -188,22 +204,6 @@
       "kategori": "game",
       "sebep": "Marvel Rivals oyununun resmi kanalında yayımlanan, yeni bir karakteri (Dracula) tanıtan bir oyun fragmanıdır, sıradan oynanış videosu değildir.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-12-08T18:01:10Z",
-      "baslik": "Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
-      "link": "https://www.youtube.com/watch?v=qYObbMEqybE",
-      "kategori": "game",
-      "sebep": "Video, Marvel Rivals oyununun Dracula karakterini tanıtan bir sinematik fragman olduğu için Marvel oyunu tanıtımı kapsamına giriyor.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-08T16:01:06Z",
-      "baslik": "Best of Professor X and Magneto | X-Men '97 | Compilation",
-      "link": "https://www.youtube.com/watch?v=NjJLxaiN7pY",
-      "kategori": "film",
-      "sebep": "Marvel'ın resmi kanalında yayınlanan, X-Men '97 animasyon dizisinin 1. ve 2. sezonlarından sahneleri bir araya getiren tanıtıcı bir derlemedir.",
-      "shorts": false
     }
   ]
 }
