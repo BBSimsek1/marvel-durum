@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-16T15:00:45Z",
+  "guncelleme": "2026-12-16T16:00:49Z",
   "son_tarama": {
-    "zaman": "2026-12-16T15:00:44Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-16T16:00:45Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-16",
-    "cagri": 3,
+    "cagri": 4,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16T16:00:49Z",
+      "baslik": "Epic Avengers and MCU Team-Ups! | Compilation",
+      "link": "https://www.youtube.com/watch?v=1-weD4HZ_UM",
+      "kategori": "film",
+      "sebep": "Video, Avengers, Fantastic Four ve Thunderbolts* filmlerinden süper kahraman takım-up sahnelerini bir araya getiren, Marvel filmlerini tanıtan bir klip derlemesi.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-16T00:00:51Z",
       "baslik": "Remy LeBeau, what are you doing here?",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/4URxYUR3zus",
       "kategori": "film",
       "sebep": "Video, \"Avengers: Doomsday\" filmine ait \"Doom is here.\" başlıklı bir tanıtım klibi gibi görünüyor, ancak açıklamada etkinlik katılımı da belirtildiği için kesin bir sınıflandırma yapılamıyor.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-08T21:01:08Z",
-      "baslik": "Natasha Dances With Danger and Grace! | Black Widow's New Costume Reveal | #MarvelRivals",
-      "link": "https://www.youtube.com/shorts/Pj93daDxMkw",
-      "kategori": "game",
-      "sebep": "Video, resmi Marvel Rivals kanalında yayınlanan ve Black Widow'un yeni kostümünü sinematik bir tanıtımla gösteren oyun içi fragman niteliğinde bir içerik.",
       "shorts": true
     }
   ]
