@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-15T23:00:45Z",
+  "guncelleme": "2026-12-16T00:00:53Z",
   "son_tarama": {
-    "zaman": "2026-12-15T23:00:43Z",
-    "yeni_video": 0,
-    "claude_cagri": 1,
+    "zaman": "2026-12-16T00:00:42Z",
+    "yeni_video": 1,
+    "claude_cagri": 3,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
-    "tarih": "2026-12-15",
-    "cagri": 55,
+    "tarih": "2026-12-16",
+    "cagri": 3,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16T00:00:51Z",
+      "baslik": "Remy LeBeau, what are you doing here?",
+      "link": "https://www.youtube.com/shorts/SwchdcFXbQ4",
+      "kategori": "film",
+      "sebep": "Başlık, Gambit (Remy LeBeau) karakterinin geçtiği bir sahneye ait diyalog gibi göründüğü için Marvel dizi veya film sinematiği olabilir, ancak açıklamada içeriğin türü net belirtilmediğinden bu değerlendirme başlık ve kanal bilgisine dayanıyor.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-15T18:00:48Z",
       "baslik": "A Legend Returns Just in Time for Doomsday! 🛡️ | Captain America's New Costume | #MarvelRivals",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/Pj93daDxMkw",
       "kategori": "game",
       "sebep": "Video, resmi Marvel Rivals kanalında yayınlanan ve Black Widow'un yeni kostümünü sinematik bir tanıtımla gösteren oyun içi fragman niteliğinde bir içerik.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-08T19:01:09Z",
-      "baslik": "The Lord of Vampires Arrives in Dark Armor! | Dracula's New Costume Reveal | #MarvelRivals",
-      "link": "https://www.youtube.com/shorts/ClTztD3aKZs",
-      "kategori": "game",
-      "sebep": "Resmi Marvel Rivals kanalına ait, Dracula'nın yeni kostümünü dramatik bir sinematik havayla tanıtan bir oyun fragmanı niteliğinde.",
       "shorts": true
     }
   ]
