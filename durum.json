@@ -1,8 +1,8 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-16T16:00:49Z",
+  "guncelleme": "2026-12-16T17:00:47Z",
   "son_tarama": {
-    "zaman": "2026-12-16T16:00:45Z",
+    "zaman": "2026-12-16T17:00:43Z",
     "yeni_video": 1,
     "claude_cagri": 1,
     "bekleyen": 0,
@@ -10,7 +10,7 @@
   },
   "kullanim": {
     "tarih": "2026-12-16",
-    "cagri": 4,
+    "cagri": 5,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16T17:00:46Z",
+      "baslik": "Get new Nightcrawler costume for Free | Doomsday New Event Trailer | #MarvelRivals",
+      "link": "https://www.youtube.com/shorts/og9xYMgQg7E",
+      "kategori": "game",
+      "sebep": "Video, Marvel Rivals oyununun resmi 'Doomsday' etkinlik fragmanı niteliğinde bir oyun tanıtım videosudur ve sıradan oynanış, canlı yayın, yama notu veya kısa sosyal medya klibi değildir.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-16T16:00:49Z",
       "baslik": "Epic Avengers and MCU Team-Ups! | Compilation",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/43neutYXbkA",
       "kategori": "film",
       "sebep": "Marvel'ın resmi kanalında yayınlanan, Captain America: Brave New World filmini tanıtan bir Marvel film klibi/fragmanı.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-08T22:01:08Z",
-      "baslik": "Doom is here.",
-      "link": "https://www.youtube.com/shorts/4URxYUR3zus",
-      "kategori": "film",
-      "sebep": "Video, \"Avengers: Doomsday\" filmine ait \"Doom is here.\" başlıklı bir tanıtım klibi gibi görünüyor, ancak açıklamada etkinlik katılımı da belirtildiği için kesin bir sınıflandırma yapılamıyor.",
       "shorts": true
     }
   ]
