@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-17T00:00:50Z",
+  "guncelleme": "2026-12-17T01:01:22Z",
   "son_tarama": {
-    "zaman": "2026-12-17T00:00:43Z",
-    "yeni_video": 2,
-    "claude_cagri": 3,
+    "zaman": "2026-12-17T01:00:50Z",
+    "yeni_video": 5,
+    "claude_cagri": 6,
     "bekleyen": 0,
-    "sonuc": "ok"
+    "sonuc": "uyari"
   },
   "kullanim": {
     "tarih": "2026-12-17",
-    "cagri": 3,
+    "cagri": 9,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,46 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17T01:01:22Z",
+      "baslik": "Avengers: Doomsday 💥 | The Rise of Doom | In Cinemas 16 December",
+      "link": "https://www.youtube.com/watch?v=uIs40O7aHZM",
+      "kategori": "film",
+      "sebep": "Video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi Marvel tanıtım fragmanı niteliğinde.",
+      "shorts": false
+    },
+    {
+      "zaman": "2026-12-17T01:01:20Z",
+      "baslik": "Avengers: Doomsday ⚡ | Time to Assemble | In Cinemas 16 December",
+      "link": "https://www.youtube.com/watch?v=nkGKlqKzTew",
+      "kategori": "film",
+      "sebep": "Video, resmi Marvel Entertainment kanalında yayımlanan ve 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin fragmanı/tanıtım videosudur.",
+      "shorts": false
+    },
+    {
+      "zaman": "2026-12-17T01:01:13Z",
+      "baslik": "Avengers: Doomsday 💥 | Unexpected Alliances | In Cinemas 16 December",
+      "link": "https://www.youtube.com/shorts/0xsNfsBqM8Q",
+      "kategori": "film",
+      "sebep": "Video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filmi için hazırlanmış resmi bir Marvel fragmanı/sinematik tanıtımdır.",
+      "shorts": true
+    },
+    {
+      "zaman": "2026-12-17T01:00:54Z",
+      "baslik": "Avengers: Doomsday ⏳ | The Countdown to Doom | In Cinemas 16 December",
+      "link": "https://www.youtube.com/shorts/ZC1FwG6Z_IM",
+      "kategori": "film",
+      "sebep": "Video, Marvel Entertainment kanalında yayımlanan ve 16 Aralık'ta vizyona girecek Avengers: Doomsday filmini tanıtan bir geri sayım fragmanı/tanıtım sinematiğidir.",
+      "shorts": true
+    },
+    {
+      "zaman": "2026-12-17T01:00:52Z",
+      "baslik": "Avengers: Doomsday 🔥 | Power Redefined | In Cinemas 16 December",
+      "link": "https://www.youtube.com/shorts/-jXKULb594o",
+      "kategori": "film",
+      "sebep": "Video, Marvel Entertainment kanalında yayımlanan Avengers: Doomsday filminin resmi fragmanıdır ve Marvel evreniyle doğrudan ilgilidir.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-17T00:00:49Z",
       "baslik": "A can't miss movie event on the big screen.",
@@ -163,46 +203,6 @@
       "link": "https://www.youtube.com/watch?v=PE21bBeIV3o",
       "kategori": "film",
       "sebep": "Video, Avengers: Doomsday filminin dünya prömiyeri kapsamında yönetmenlerin kulise dair anlattığı resmi bir Marvel film tanıtım içeriğidir; oynanış, canlı yayın, yama notu veya kısa sosyal medya klibi değildir.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-15T04:01:09Z",
-      "baslik": "Welcome to the World Premiere of Avengers: Doomsday at the Intuit Dome!",
-      "link": "https://www.youtube.com/shorts/S8MVyrOQOIo",
-      "kategori": "film",
-      "sebep": "Video, Marvel filmi Avengers: Doomsday'in dünya prömiyerini konu alıyor ve film fragmanı veya sinematik içerik barındırma ihtimali taşıyor.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-14T18:01:10Z",
-      "baslik": "Bucky Brings a Metal Fist to Doomsday! | Winter Soldier's New Costume Reveal | #MarvelRivals",
-      "link": "https://www.youtube.com/shorts/XgaWdxLfkc4",
-      "kategori": "game",
-      "sebep": "Marvel Rivals resmi kanalından yayımlanan, Winter Soldier'ın yeni kostümünü sinematik bir tanıtımla gösteren oyun fragmanı niteliğinde bir video.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-14T16:01:08Z",
-      "baslik": "Marvel Animation's Your Friendly Neighborhood Spider-Man Season 2 | Official Trailer",
-      "link": "https://www.youtube.com/watch?v=vRq5f75XuyU",
-      "kategori": "film",
-      "sebep": "Video, Marvel evrenindeki animasyon dizisi Your Friendly Neighborhood Spider-Man'in 2. sezonunun resmi fragmanıdır.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-11T19:01:11Z",
-      "baslik": "ONE WEEK. #AvengersDoomsday",
-      "link": "https://www.youtube.com/shorts/_VpZAoZrxyU",
-      "kategori": "film",
-      "sebep": "Resmi Marvel kanalında yayımlanan, Avengers: Doomsday filmi için geri sayım yapan bir film tanıtım klibi.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-11T04:01:02Z",
-      "baslik": "Doctor Doom Joins Marvel Rivals | Season 12 Trailer",
-      "link": "https://www.youtube.com/watch?v=m9ymll6HJMk",
-      "kategori": "game",
-      "sebep": "Video, Marvel Rivals oyununun 12. sezon hikâye odaklı resmi fragmanı olup oyun sinematiği niteliğinde bir tanıtımdır.",
       "shorts": false
     }
   ]
