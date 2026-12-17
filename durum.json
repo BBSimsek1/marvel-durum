@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-16T23:00:49Z",
+  "guncelleme": "2026-12-17T00:00:50Z",
   "son_tarama": {
-    "zaman": "2026-12-16T23:00:42Z",
-    "yeni_video": 0,
-    "claude_cagri": 2,
+    "zaman": "2026-12-17T00:00:43Z",
+    "yeni_video": 2,
+    "claude_cagri": 3,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
-    "tarih": "2026-12-16",
-    "cagri": 9,
+    "tarih": "2026-12-17",
+    "cagri": 3,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,22 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17T00:00:49Z",
+      "baslik": "A can't miss movie event on the big screen.",
+      "link": "https://www.youtube.com/shorts/cP49gfyqa3k",
+      "kategori": "film",
+      "sebep": "Video, Marvel evrenine ait Avengers: Doomsday filminin vizyon tanıtımını yapan bir film promosyonu niteliğinde.",
+      "shorts": true
+    },
+    {
+      "zaman": "2026-12-17T00:00:47Z",
+      "baslik": "It's almost time.",
+      "link": "https://www.youtube.com/shorts/msKBSARCHlU",
+      "kategori": "film",
+      "sebep": "Video, Marvel Entertainment kanalında yayımlanan Avengers: Doomsday filminin tanıtım kliplidir ve Marvel evreniyle ilgili bir film fragmanı/teaser niteliğindedir.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-16T18:00:50Z",
       "baslik": "EPIC MCU team-ups! 🤝",
@@ -188,22 +204,6 @@
       "kategori": "game",
       "sebep": "Video, Marvel Rivals oyununun 12. sezon hikâye odaklı resmi fragmanı olup oyun sinematiği niteliğinde bir tanıtımdır.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-12-11T04:01:00Z",
-      "baslik": "The Emperor Returns | Marvel Rivals Season 12 Trailer | Marvel Rivals",
-      "link": "https://www.youtube.com/watch?v=tJqhOtUIucM",
-      "kategori": "game",
-      "sebep": "Marvel Rivals oyununun Season 12 sezon fragmanı olup, Marvel evrenine ait sinematik bir oyun tanıtımıdır.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-10T19:01:07Z",
-      "baslik": "Iman Vellani will return as Ms. Marvel in Avengers: Doomsday.",
-      "link": "https://www.youtube.com/shorts/8bhA4SeNt4I",
-      "kategori": "film",
-      "sebep": "Video, Marvel'ın resmi kanalından yayımlanmış, Avengers: Doomsday filmine ilişkin bir oyuncu kadro duyurusu/tanıtım içeriğidir; oynanış, canlı yayın veya yama notu değildir.",
-      "shorts": true
     }
   ]
 }
