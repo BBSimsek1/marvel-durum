@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-17T01:01:22Z",
+  "guncelleme": "2026-12-17T01:28:39Z",
   "son_tarama": {
-    "zaman": "2026-12-17T01:00:50Z",
-    "yeni_video": 5,
-    "claude_cagri": 6,
+    "zaman": "2026-12-17T01:28:33Z",
+    "yeni_video": 2,
+    "claude_cagri": 2,
     "bekleyen": 0,
-    "sonuc": "uyari"
+    "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-17",
-    "cagri": 9,
+    "cagri": 11,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,22 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17T01:28:38Z",
+      "baslik": "Avengers: Doomsday 🌌 | Worlds Collide | In Cinemas 16 December",
+      "link": "https://www.youtube.com/watch?v=pDvX9I0wWQM",
+      "kategori": "film",
+      "sebep": "Video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi \"Worlds Collide\" fragmanı olup Marvel evreniyle doğrudan ilgilidir.",
+      "shorts": false
+    },
+    {
+      "zaman": "2026-12-17T01:28:36Z",
+      "baslik": "Avengers: Doomsday 🌌 | Beyond the Multiverse | In Cinemas 16 December",
+      "link": "https://www.youtube.com/shorts/24n0Mr3Pq8c",
+      "kategori": "film",
+      "sebep": "Video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filmi için hazırlanmış resmi bir Marvel fragmanı/tanıtım videosudur.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-17T01:01:22Z",
       "baslik": "Avengers: Doomsday 💥 | The Rise of Doom | In Cinemas 16 December",
@@ -187,22 +203,6 @@
       "link": "https://www.youtube.com/watch?v=dN1fbubuq7Y",
       "kategori": "film",
       "sebep": "Video, Avengers: Doomsday filminin tanıtım amaçlı bir içeriği olup Tom Hiddleston'ın Loki'nin MCU'daki gelişimini özetlediği bir film röportajı/fragmanı niteliğinde.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-15T08:01:06Z",
-      "baslik": "Pedro Pascal On Bringing the Families & Heroes Together | Avengers: Doomsday World Premiere",
-      "link": "https://www.youtube.com/watch?v=aVarsZH7S7I",
-      "kategori": "film",
-      "sebep": "Video, Avengers: Doomsday filmi için Marvel'ın resmi kanalında yayınlanan, Pedro Pascal'ın katıldığı bir dünya prömiyeri tanıtım içeriğidir.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-15T07:01:08Z",
-      "baslik": "Directors Anthony and Joe Russo Discuss Behind the Scenes of Avengers: Doomsday | World Premiere",
-      "link": "https://www.youtube.com/watch?v=PE21bBeIV3o",
-      "kategori": "film",
-      "sebep": "Video, Avengers: Doomsday filminin dünya prömiyeri kapsamında yönetmenlerin kulise dair anlattığı resmi bir Marvel film tanıtım içeriğidir; oynanış, canlı yayın, yama notu veya kısa sosyal medya klibi değildir.",
       "shorts": false
     }
   ]
