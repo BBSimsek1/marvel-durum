@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-17T01:28:39Z",
+  "guncelleme": "2026-12-17T02:00:55Z",
   "son_tarama": {
-    "zaman": "2026-12-17T01:28:33Z",
-    "yeni_video": 2,
-    "claude_cagri": 2,
+    "zaman": "2026-12-17T02:00:42Z",
+    "yeni_video": 7,
+    "claude_cagri": 7,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-17",
-    "cagri": 11,
+    "cagri": 18,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,62 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17T02:00:55Z",
+      "baslik": "Avengers: Doomsday 💥 | The Ultimate Showdown | In Cinemas 16 December",
+      "link": "https://www.youtube.com/shorts/HSgtv4LbyxQ",
+      "kategori": "film",
+      "sebep": "Video, Marvel Entertainment kanalından paylaşılan ve 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi fragmanıdır.",
+      "shorts": true
+    },
+    {
+      "zaman": "2026-12-17T02:00:53Z",
+      "baslik": "Avengers: Doomsday 🌌 | One Common Enemy | In Cinemas 16 December",
+      "link": "https://www.youtube.com/watch?v=Dkl7W2Yp1Bc",
+      "kategori": "film",
+      "sebep": "Video, Marvel evrenine ait Avengers: Doomsday filminin \"One Common Enemy\" adlı resmi fragmanıdır.",
+      "shorts": false
+    },
+    {
+      "zaman": "2026-12-17T02:00:51Z",
+      "baslik": "Avengers: Doomsday 💥 | A Battle Beyond Worlds | In Cinemas 16 December",
+      "link": "https://www.youtube.com/watch?v=vNmY9LYkXBc",
+      "kategori": "film",
+      "sebep": "Video, Avengers: Doomsday filminin resmi tanıtım fragmanı/sinematiğidir ve Marvel evreniyle doğrudan ilgilidir.",
+      "shorts": false
+    },
+    {
+      "zaman": "2026-12-17T02:00:49Z",
+      "baslik": "Avengers: Doomsday 🔥 | Face the Doom | In Cinemas 16 December",
+      "link": "https://www.youtube.com/shorts/clC_TPtcjoo",
+      "kategori": "film",
+      "sebep": "Video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filmi için hazırlanmış resmi bir Marvel fragmanı niteliğinde.",
+      "shorts": true
+    },
+    {
+      "zaman": "2026-12-17T02:00:47Z",
+      "baslik": "Avengers: Doomsday 🌌 | A New Era Begins | In Cinemas 16 December",
+      "link": "https://www.youtube.com/watch?v=_ew1jVborMM",
+      "kategori": "film",
+      "sebep": "Video, Marvel Studios'un 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi fragmanı niteliğinde bir sinematik tanıtımdır.",
+      "shorts": false
+    },
+    {
+      "zaman": "2026-12-17T02:00:46Z",
+      "baslik": "Avengers: Doomsday 💥 | All Roads Lead to Doom | In Cinemas 16 December",
+      "link": "https://www.youtube.com/shorts/TU_KR-4DCf4",
+      "kategori": "film",
+      "sebep": "Video, Marvel Entertainment kanalında yayımlanan Avengers: Doomsday filminin resmi fragmanı/tanıtım videosudur.",
+      "shorts": true
+    },
+    {
+      "zaman": "2026-12-17T02:00:44Z",
+      "baslik": "Avengers: Doomsday 🔥 | The Power of Doom | In Cinemas 16 December",
+      "link": "https://www.youtube.com/shorts/G4FG0b9Terk",
+      "kategori": "film",
+      "sebep": "Marvel Entertainment kanalına ait bu video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi fragmanı/tanıtım sinematiğidir.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-17T01:28:38Z",
       "baslik": "Avengers: Doomsday 🌌 | Worlds Collide | In Cinemas 16 December",
@@ -148,62 +204,6 @@
       "kategori": "film",
       "sebep": "Başlık, Gambit (Remy LeBeau) karakterinin geçtiği bir sahneye ait diyalog gibi göründüğü için Marvel dizi veya film sinematiği olabilir, ancak açıklamada içeriğin türü net belirtilmediğinden bu değerlendirme başlık ve kanal bilgisine dayanıyor.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-12-15T18:00:48Z",
-      "baslik": "A Legend Returns Just in Time for Doomsday! 🛡️ | Captain America's New Costume | #MarvelRivals",
-      "link": "https://www.youtube.com/shorts/ufX9JSzUQEQ",
-      "kategori": "game",
-      "sebep": "Video, Marvel Rivals oyunu için Captain America'nın yeni kostümünü anlatımlı bir tanıtım sinematiğiyle sunuyor; sıradan oynanış, canlı yayın veya yama notu tanıtımı değil.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-15T17:00:54Z",
-      "baslik": "Face the Doomsday | Claim Your Free Magneto Costume from the New Mode | #MarvelRivals",
-      "link": "https://www.youtube.com/shorts/Xjw-8E9EsLg",
-      "kategori": "game",
-      "sebep": "Kanal ve başlık, Marvel Rivals oyununun yeni modunu tanıtan bir fragman/sinematik gibi görünüyor, ancak açıklama boş olduğu ve içerik doğrudan incelenemediği için bu değerlendirme yalnızca başlığa dayanıyor.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-15T11:00:58Z",
-      "baslik": "Alan Cumming Returns to Marvel as Nightcrawler in Avengers: Doomsday! | World Premiere",
-      "link": "https://www.youtube.com/watch?v=dASp1X2KTMM",
-      "kategori": "film",
-      "sebep": "Video, Avengers: Doomsday filminden Alan Cumming'in Nightcrawler olarak dönüşünü gösteren resmi Marvel film klibi/fragmanıdır.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-15T11:00:53Z",
-      "baslik": "Winston Duke's M'Baku Returns as King of Wakanda | Avengers: Doomsday World Premiere",
-      "link": "https://www.youtube.com/watch?v=F5QuTR9K9Mo",
-      "kategori": "film",
-      "sebep": "Video, Avengers: Doomsday filmi için Marvel'ın resmi yayınladığı, Winston Duke'un M'Baku karakterini tanıtan bir film klibidir.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-15T10:00:56Z",
-      "baslik": "Channing Tatum Discusses What's in the Cards for Gambit in Avengers: Doomsday | World Premiere",
-      "link": "https://www.youtube.com/watch?v=xsoXyKaKtqc",
-      "kategori": "film",
-      "sebep": "Video, Avengers: Doomsday filminin dünya prömiyeri kapsamında Channing Tatum'un Gambit karakteri hakkında konuştuğu bir film tanıtım videosu.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-15T08:01:18Z",
-      "baslik": "Vanessa Kirby on Sue Storm & Doctor Doom's History | Avengers: Doomsday World Premiere",
-      "link": "https://www.youtube.com/watch?v=CYX4KEQdFd8",
-      "kategori": "film",
-      "sebep": "Video, Avengers: Doomsday filmi için hazırlanmış bir tanıtım içeriği olup Vanessa Kirby'nin Sue Storm ve Doctor Doom'un çizgi roman geçmişini filmle ilişkilendirerek anlattığı bir Marvel film videosudur.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-15T08:01:13Z",
-      "baslik": "Tom Hiddleston Speaks to Loki's MCU Evolution | Avengers: Doomsday World Premiere",
-      "link": "https://www.youtube.com/watch?v=dN1fbubuq7Y",
-      "kategori": "film",
-      "sebep": "Video, Avengers: Doomsday filminin tanıtım amaçlı bir içeriği olup Tom Hiddleston'ın Loki'nin MCU'daki gelişimini özetlediği bir film röportajı/fragmanı niteliğinde.",
-      "shorts": false
     }
   ]
 }
