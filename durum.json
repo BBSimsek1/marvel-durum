@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-17T14:00:43Z",
+  "guncelleme": "2026-12-17T15:00:56Z",
   "son_tarama": {
-    "zaman": "2026-12-17T14:00:42Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-17T15:00:50Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-17",
-    "cagri": 20,
+    "cagri": 21,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17T15:00:54Z",
+      "baslik": "Locked in.",
+      "link": "https://www.youtube.com/shorts/guSBi4FH2tU",
+      "kategori": "film",
+      "sebep": "Marvel kanalında yayımlanan video, yaklaşan Avengers: Doomsday filminin tanıtımına yönelik olup bir film fragmanı/tanıtım klibi niteliğinde görünüyor.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-17T02:00:55Z",
       "baslik": "Avengers: Doomsday 💥 | The Ultimate Showdown | In Cinemas 16 December",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Video, Avengers, Fantastic Four ve Thunderbolts* filmlerinden süper kahraman takım-up sahnelerini bir araya getiren, Marvel filmlerini tanıtan bir klip derlemesi.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-12-16T00:00:51Z",
-      "baslik": "Remy LeBeau, what are you doing here?",
-      "link": "https://www.youtube.com/shorts/SwchdcFXbQ4",
-      "kategori": "film",
-      "sebep": "Başlık, Gambit (Remy LeBeau) karakterinin geçtiği bir sahneye ait diyalog gibi göründüğü için Marvel dizi veya film sinematiği olabilir, ancak açıklamada içeriğin türü net belirtilmediğinden bu değerlendirme başlık ve kanal bilgisine dayanıyor.",
-      "shorts": true
     }
   ]
 }
