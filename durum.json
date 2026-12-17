@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-17T16:00:41Z",
+  "guncelleme": "2026-12-17T17:00:52Z",
   "son_tarama": {
-    "zaman": "2026-12-17T16:00:40Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-17T17:00:46Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-17",
-    "cagri": 22,
+    "cagri": 23,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17T17:00:49Z",
+      "baslik": "Prepare for everything.",
+      "link": "https://www.youtube.com/shorts/neO-ekrimUk",
+      "kategori": "film",
+      "sebep": "Marvel resmi kanalında yayınlanan, Avengers: Doomsday filminin vizyon tanıtımını yapan bir film fragmanı/tanıtım videosu.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-17T15:00:54Z",
       "baslik": "Locked in.",
@@ -196,14 +204,6 @@
       "kategori": "game",
       "sebep": "Video, Marvel Rivals oyununun resmi 'Doomsday' etkinlik fragmanı niteliğinde bir oyun tanıtım videosudur ve sıradan oynanış, canlı yayın, yama notu veya kısa sosyal medya klibi değildir.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-12-16T16:00:49Z",
-      "baslik": "Epic Avengers and MCU Team-Ups! | Compilation",
-      "link": "https://www.youtube.com/watch?v=1-weD4HZ_UM",
-      "kategori": "film",
-      "sebep": "Video, Avengers, Fantastic Four ve Thunderbolts* filmlerinden süper kahraman takım-up sahnelerini bir araya getiren, Marvel filmlerini tanıtan bir klip derlemesi.",
-      "shorts": false
     }
   ]
 }
