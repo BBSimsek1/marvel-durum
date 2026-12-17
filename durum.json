@@ -1,8 +1,8 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-17T05:01:03Z",
+  "guncelleme": "2026-12-17T06:01:07Z",
   "son_tarama": {
-    "zaman": "2026-12-17T05:00:42Z",
+    "zaman": "2026-12-17T06:00:46Z",
     "yeni_video": 0,
     "claude_cagri": 0,
     "bekleyen": 0,
@@ -27,7 +27,7 @@
       "id": "UCWzmOSSiSPbVnVu3ZAyDx2w",
       "fails": 0,
       "durum": "ok",
-      "yontem": "liste"
+      "yontem": "kanal"
     },
     {
       "ad": "Insomniac Games",
