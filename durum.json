@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-18T17:00:47Z",
+  "guncelleme": "2026-12-18T18:00:52Z",
   "son_tarama": {
-    "zaman": "2026-12-18T17:00:46Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-18T18:00:46Z",
+    "yeni_video": 1,
+    "claude_cagri": 2,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-18",
-    "cagri": 1,
+    "cagri": 3,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18T18:00:49Z",
+      "baslik": "Avengers: Doomsday | Now Playing in Theaters",
+      "link": "https://www.youtube.com/watch?v=NxS-_bK6WYI",
+      "kategori": "film",
+      "sebep": "Video, Marvel'ın Avengers: Doomsday filminin sinemalarda vizyonda olduğunu duyuran resmi tanıtım içeriği; oynanış, canlı yayın, yama notu veya sosyal medya klibi değil.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-17T17:00:49Z",
       "baslik": "Prepare for everything.",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/K8VblzqWcPQ",
       "kategori": "film",
       "sebep": "Resmi Marvel kanalında yayınlanan, Avengers, Fantastic Four ve Thunderbolts* filmlerinden takım çalışması sahnelerini bir araya getiren, Marvel film içeriğini tanıtan bir promosyon videosu.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-16T17:00:46Z",
-      "baslik": "Get new Nightcrawler costume for Free | Doomsday New Event Trailer | #MarvelRivals",
-      "link": "https://www.youtube.com/shorts/og9xYMgQg7E",
-      "kategori": "game",
-      "sebep": "Video, Marvel Rivals oyununun resmi 'Doomsday' etkinlik fragmanı niteliğinde bir oyun tanıtım videosudur ve sıradan oynanış, canlı yayın, yama notu veya kısa sosyal medya klibi değildir.",
       "shorts": true
     }
   ]
