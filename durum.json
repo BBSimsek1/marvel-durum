@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-18T20:00:53Z",
+  "guncelleme": "2026-12-18T21:00:58Z",
   "son_tarama": {
-    "zaman": "2026-12-18T20:00:46Z",
-    "yeni_video": 0,
-    "claude_cagri": 2,
+    "zaman": "2026-12-18T21:00:48Z",
+    "yeni_video": 1,
+    "claude_cagri": 3,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-18",
-    "cagri": 7,
+    "cagri": 10,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18T21:00:53Z",
+      "baslik": "The countdown is over.",
+      "link": "https://www.youtube.com/shorts/VGqKKe-68dE",
+      "kategori": "film",
+      "sebep": "Video, Marvel evreniyle ilgili Avengers: Doomsday filminin resmi tanıtım içeriğidir ve oynanış, yama notu veya canlı yayın değil, bir film fragmanı/tanıtım sinematiğidir.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-18T18:00:49Z",
       "baslik": "Avengers: Doomsday | Now Playing in Theaters",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/msKBSARCHlU",
       "kategori": "film",
       "sebep": "Video, Marvel Entertainment kanalında yayımlanan Avengers: Doomsday filminin tanıtım kliplidir ve Marvel evreniyle ilgili bir film fragmanı/teaser niteliğindedir.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-16T18:00:50Z",
-      "baslik": "EPIC MCU team-ups! 🤝",
-      "link": "https://www.youtube.com/shorts/K8VblzqWcPQ",
-      "kategori": "film",
-      "sebep": "Resmi Marvel kanalında yayınlanan, Avengers, Fantastic Four ve Thunderbolts* filmlerinden takım çalışması sahnelerini bir araya getiren, Marvel film içeriğini tanıtan bir promosyon videosu.",
       "shorts": true
     }
   ]
