@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-19T19:11:14Z",
+  "guncelleme": "2026-12-19T20:00:49Z",
   "son_tarama": {
-    "zaman": "2026-12-19T19:11:14Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-19T20:00:45Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-19",
-    "cagri": 0,
+    "cagri": 1,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19T20:00:49Z",
+      "baslik": "Let's get started.",
+      "link": "https://www.youtube.com/shorts/zm2N_Ao5MCc",
+      "kategori": "film",
+      "sebep": "Açıklamada Avengers: Doomsday filminin vizyonda olduğu belirtiliyor ve video Marvel'ın resmi kanalından yayımlanmış, bu da onu film tanıtımı/sinematiği olarak değerlendirmeyi mümkün kılıyor; yalnızca başlık ve açıklamaya dayanarak yapılmış bir değerlendirme.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-18T21:00:53Z",
       "baslik": "The countdown is over.",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/cP49gfyqa3k",
       "kategori": "film",
       "sebep": "Video, Marvel evrenine ait Avengers: Doomsday filminin vizyon tanıtımını yapan bir film promosyonu niteliğinde.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-17T00:00:47Z",
-      "baslik": "It's almost time.",
-      "link": "https://www.youtube.com/shorts/msKBSARCHlU",
-      "kategori": "film",
-      "sebep": "Video, Marvel Entertainment kanalında yayımlanan Avengers: Doomsday filminin tanıtım kliplidir ve Marvel evreniyle ilgili bir film fragmanı/teaser niteliğindedir.",
       "shorts": true
     }
   ]
