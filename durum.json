@@ -1,8 +1,8 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-19T20:00:49Z",
+  "guncelleme": "2026-12-19T21:00:48Z",
   "son_tarama": {
-    "zaman": "2026-12-19T20:00:45Z",
+    "zaman": "2026-12-19T21:00:43Z",
     "yeni_video": 1,
     "claude_cagri": 1,
     "bekleyen": 0,
@@ -10,7 +10,7 @@
   },
   "kullanim": {
     "tarih": "2026-12-19",
-    "cagri": 1,
+    "cagri": 2,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19T21:00:46Z",
+      "baslik": "All hail Doom. Avengers: Doomsday is the #1 movie in the world.",
+      "link": "https://www.youtube.com/shorts/y8vFyRJViVQ",
+      "kategori": "film",
+      "sebep": "Video, Marvel'ın resmi kanalında yayımlanan ve Avengers: Doomsday filmini tanıtan bir Marvel film fragmanı/tanıtım içeriğidir.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-19T20:00:49Z",
       "baslik": "Let's get started.",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/-jXKULb594o",
       "kategori": "film",
       "sebep": "Video, Marvel Entertainment kanalında yayımlanan Avengers: Doomsday filminin resmi fragmanıdır ve Marvel evreniyle doğrudan ilgilidir.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-17T00:00:49Z",
-      "baslik": "A can't miss movie event on the big screen.",
-      "link": "https://www.youtube.com/shorts/cP49gfyqa3k",
-      "kategori": "film",
-      "sebep": "Video, Marvel evrenine ait Avengers: Doomsday filminin vizyon tanıtımını yapan bir film promosyonu niteliğinde.",
       "shorts": true
     }
   ]
