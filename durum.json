@@ -1,8 +1,8 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-20T06:01:55Z",
+  "guncelleme": "2026-12-20T06:41:17Z",
   "son_tarama": {
-    "zaman": "2026-12-20T06:00:40Z",
+    "zaman": "2026-12-20T06:40:12Z",
     "yeni_video": 0,
     "claude_cagri": 0,
     "bekleyen": 0,
@@ -20,7 +20,7 @@
       "id": "UCvC4D8onUfXzvjTOM-dBfEA",
       "fails": 0,
       "durum": "ok",
-      "yontem": "kanal"
+      "yontem": "api"
     },
     {
       "ad": "Marvel Rivals",
@@ -41,7 +41,7 @@
       "id": "UCgsbO683Z1-_FknDdKmyrMA",
       "fails": 0,
       "durum": "ok",
-      "yontem": "liste"
+      "yontem": "kanal"
     }
   ],
   "bildirimler": [
