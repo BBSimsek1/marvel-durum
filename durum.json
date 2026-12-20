@@ -1,8 +1,8 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-20T04:00:48Z",
+  "guncelleme": "2026-12-20T05:01:54Z",
   "son_tarama": {
-    "zaman": "2026-12-20T04:00:46Z",
+    "zaman": "2026-12-20T05:00:42Z",
     "yeni_video": 0,
     "claude_cagri": 0,
     "bekleyen": 0,
@@ -20,21 +20,21 @@
       "id": "UCvC4D8onUfXzvjTOM-dBfEA",
       "fails": 0,
       "durum": "ok",
-      "yontem": "kanal"
+      "yontem": "api"
     },
     {
       "ad": "Marvel Rivals",
       "id": "UCWzmOSSiSPbVnVu3ZAyDx2w",
       "fails": 0,
       "durum": "ok",
-      "yontem": "kanal"
+      "yontem": "api"
     },
     {
       "ad": "Insomniac Games",
       "id": "UCbBuGaZMd6bN1mxW886u1Gg",
       "fails": 0,
       "durum": "ok",
-      "yontem": "kanal"
+      "yontem": "api"
     },
     {
       "ad": "MARVEL SNAP",
