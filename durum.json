@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-21T14:00:46Z",
+  "guncelleme": "2026-12-21T15:00:54Z",
   "son_tarama": {
-    "zaman": "2026-12-21T14:00:45Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-21T15:00:52Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-21",
-    "cagri": 0,
+    "cagri": 1,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-21T15:00:54Z",
+      "baslik": "Bucky and Sam Fight John Walker | The Falcon and the Winter Solder | Official Clip",
+      "link": "https://www.youtube.com/watch?v=8xPshvldnMY",
+      "kategori": "film",
+      "sebep": "Video, Marvel Studios dizisi The Falcon and the Winter Soldier'dan resmi bir sahne klibi olup Marvel evreniyle doğrudan ilgilidir.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-20T22:35:59Z",
       "baslik": "Stronger and better together.",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/0xsNfsBqM8Q",
       "kategori": "film",
       "sebep": "Video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filmi için hazırlanmış resmi bir Marvel fragmanı/sinematik tanıtımdır.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-17T01:00:54Z",
-      "baslik": "Avengers: Doomsday ⏳ | The Countdown to Doom | In Cinemas 16 December",
-      "link": "https://www.youtube.com/shorts/ZC1FwG6Z_IM",
-      "kategori": "film",
-      "sebep": "Video, Marvel Entertainment kanalında yayımlanan ve 16 Aralık'ta vizyona girecek Avengers: Doomsday filmini tanıtan bir geri sayım fragmanı/tanıtım sinematiğidir.",
       "shorts": true
     }
   ]
