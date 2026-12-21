@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-21T20:00:51Z",
+  "guncelleme": "2026-12-21T20:20:33Z",
   "son_tarama": {
-    "zaman": "2026-12-21T20:00:47Z",
-    "yeni_video": 0,
+    "zaman": "2026-12-21T20:20:29Z",
+    "yeni_video": 1,
     "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-21",
-    "cagri": 3,
+    "cagri": 4,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-21T20:20:33Z",
+      "baslik": "This Cast is Delightfully Unhinged 😆",
+      "link": "https://www.youtube.com/shorts/03RhXuU3QUw",
+      "kategori": "film",
+      "sebep": "Video, Marvel'ın resmi kanalında Avengers: Doomsday filmiyle ilgili dünya prömiyeri temalı bir tanıtım içeriği olduğu için film kategorisine girer.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-21T19:00:54Z",
       "baslik": "A frozen edge meets Stark's tech | New Iron Man Costume Reveal | #MarvelRivals",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/watch?v=uIs40O7aHZM",
       "kategori": "film",
       "sebep": "Video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi Marvel tanıtım fragmanı niteliğinde.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-17T01:01:20Z",
-      "baslik": "Avengers: Doomsday ⚡ | Time to Assemble | In Cinemas 16 December",
-      "link": "https://www.youtube.com/watch?v=nkGKlqKzTew",
-      "kategori": "film",
-      "sebep": "Video, resmi Marvel Entertainment kanalında yayımlanan ve 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin fragmanı/tanıtım videosudur.",
       "shorts": false
     }
   ]
