@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-22T19:00:56Z",
+  "guncelleme": "2026-12-22T20:00:54Z",
   "son_tarama": {
-    "zaman": "2026-12-22T19:00:56Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-22T20:00:50Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-22",
-    "cagri": 2,
+    "cagri": 3,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-22T20:00:53Z",
+      "baslik": "He used to be kind. He used to be caring.",
+      "link": "https://www.youtube.com/shorts/w68LlIk8B2M",
+      "kategori": "film",
+      "sebep": "Video, Avengers: Doomsday filminin tanıtım amaçlı bir fragman veya sinematik kliptir ve açıklamasında filme bilet satışına yönlendirme yer alır.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-21T20:20:33Z",
       "baslik": "This Cast is Delightfully Unhinged 😆",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filmi için hazırlanmış resmi bir Marvel fragmanı/tanıtım videosudur.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-12-17T01:01:22Z",
-      "baslik": "Avengers: Doomsday 💥 | The Rise of Doom | In Cinemas 16 December",
-      "link": "https://www.youtube.com/watch?v=uIs40O7aHZM",
-      "kategori": "film",
-      "sebep": "Video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi Marvel tanıtım fragmanı niteliğinde.",
-      "shorts": false
     }
   ]
 }
