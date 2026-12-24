@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-24T00:00:46Z",
+  "guncelleme": "2026-12-24T01:00:53Z",
   "son_tarama": {
-    "zaman": "2026-12-24T00:00:46Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-24T01:00:50Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-24",
-    "cagri": 0,
+    "cagri": 1,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-24T01:00:53Z",
+      "baslik": "Avengers: Doomsday | Now Playing In Theaters",
+      "link": "https://www.youtube.com/watch?v=dr8e-Ow48Cw",
+      "kategori": "film",
+      "sebep": "Video, Marvel'ın Avengers: Doomsday filminin vizyon tanıtımını içeren resmi bir film fragmanı/promosyon videosu.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-23T19:00:49Z",
       "baslik": "Franklin Revives Sue 🤯 The Fantastic Four: First Steps",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Marvel Entertainment kanalına ait bu video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi fragmanı/tanıtım sinematiğidir.",
       "shorts": true
-    },
-    {
-      "zaman": "2026-12-17T01:28:38Z",
-      "baslik": "Avengers: Doomsday 🌌 | Worlds Collide | In Cinemas 16 December",
-      "link": "https://www.youtube.com/watch?v=pDvX9I0wWQM",
-      "kategori": "film",
-      "sebep": "Video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi \"Worlds Collide\" fragmanı olup Marvel evreniyle doğrudan ilgilidir.",
-      "shorts": false
     }
   ]
 }
