@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-29T15:01:01Z",
+  "guncelleme": "2026-12-29T16:00:52Z",
   "son_tarama": {
-    "zaman": "2026-12-29T15:01:00Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-29T16:00:47Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-29",
-    "cagri": 0,
+    "cagri": 1,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-29T16:00:51Z",
+      "baslik": "Cyclops + Magneto Fight Madelyne Pryor | X-Men '97 | Official Clip",
+      "link": "https://www.youtube.com/watch?v=2fHv_ci9k9U",
+      "kategori": "other",
+      "sebep": "Resmi Marvel Animation dizisi X-Men '97'nin bir sahnesini gösteren resmi bir sinematik kliptir; film veya oyun değil, dizi içeriğidir.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-28T19:00:53Z",
       "baslik": "Franklin Richards Revives Sue Storm | The Fantastic Four: First Steps | Official Clip",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Video, Marvel Studios'un 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi fragmanı niteliğinde bir sinematik tanıtımdır.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-12-17T02:00:46Z",
-      "baslik": "Avengers: Doomsday 💥 | All Roads Lead to Doom | In Cinemas 16 December",
-      "link": "https://www.youtube.com/shorts/TU_KR-4DCf4",
-      "kategori": "film",
-      "sebep": "Video, Marvel Entertainment kanalında yayımlanan Avengers: Doomsday filminin resmi fragmanı/tanıtım videosudur.",
-      "shorts": true
     }
   ]
 }
