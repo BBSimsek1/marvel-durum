@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-29T19:00:49Z",
+  "guncelleme": "2026-12-29T20:00:54Z",
   "son_tarama": {
-    "zaman": "2026-12-29T19:00:48Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-29T20:00:48Z",
+    "yeni_video": 1,
+    "claude_cagri": 2,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-29",
-    "cagri": 4,
+    "cagri": 6,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-29T20:00:52Z",
+      "baslik": "Avengers: Doomsday | Building Doomsday",
+      "link": "https://www.youtube.com/watch?v=G5LhOQKKh8M",
+      "kategori": "film",
+      "sebep": "Video, Avengers: Doomsday filminin set tasarımlarını anlatan resmi bir kulis/tanıtım içeriği olup Marvel filmiyle doğrudan ilgili, oynanış, canlı yayın, yama notu veya sosyal medya klibi değil.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-29T18:00:51Z",
       "baslik": "\"Have I not given everything?\"",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/watch?v=Dkl7W2Yp1Bc",
       "kategori": "film",
       "sebep": "Video, Marvel evrenine ait Avengers: Doomsday filminin \"One Common Enemy\" adlı resmi fragmanıdır.",
-      "shorts": false
-    },
-    {
-      "zaman": "2026-12-17T02:00:51Z",
-      "baslik": "Avengers: Doomsday 💥 | A Battle Beyond Worlds | In Cinemas 16 December",
-      "link": "https://www.youtube.com/watch?v=vNmY9LYkXBc",
-      "kategori": "film",
-      "sebep": "Video, Avengers: Doomsday filminin resmi tanıtım fragmanı/sinematiğidir ve Marvel evreniyle doğrudan ilgilidir.",
       "shorts": false
     }
   ]
