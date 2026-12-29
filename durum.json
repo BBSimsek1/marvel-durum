@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-29T17:00:54Z",
+  "guncelleme": "2026-12-29T18:00:55Z",
   "son_tarama": {
-    "zaman": "2026-12-29T17:00:49Z",
+    "zaman": "2026-12-29T18:00:49Z",
     "yeni_video": 1,
-    "claude_cagri": 1,
+    "claude_cagri": 2,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-29",
-    "cagri": 2,
+    "cagri": 4,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-29T18:00:51Z",
+      "baslik": "\"Have I not given everything?\"",
+      "link": "https://www.youtube.com/shorts/phSR6O10N3U",
+      "kategori": "film",
+      "sebep": "Video, Marvel Studios'un Black Panther: Wakanda Forever filminden bir sahneyi içeren resmi bir film klibidir.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-29T17:00:54Z",
       "baslik": "Even Your Thoughts Must Bow to the Black Queen! 👑 | New Phoenix Costume Reveal | #MarvelRivals",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Video, Avengers: Doomsday filminin resmi tanıtım fragmanı/sinematiğidir ve Marvel evreniyle doğrudan ilgilidir.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-12-17T02:00:49Z",
-      "baslik": "Avengers: Doomsday 🔥 | Face the Doom | In Cinemas 16 December",
-      "link": "https://www.youtube.com/shorts/clC_TPtcjoo",
-      "kategori": "film",
-      "sebep": "Video, 16 Aralık'ta vizyona girecek Avengers: Doomsday filmi için hazırlanmış resmi bir Marvel fragmanı niteliğinde.",
-      "shorts": true
     }
   ]
 }
