@@ -1,8 +1,8 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-30T18:00:54Z",
+  "guncelleme": "2026-12-30T18:35:10Z",
   "son_tarama": {
-    "zaman": "2026-12-30T18:00:50Z",
+    "zaman": "2026-12-30T18:35:07Z",
     "yeni_video": 1,
     "claude_cagri": 1,
     "bekleyen": 0,
@@ -10,7 +10,7 @@
   },
   "kullanim": {
     "tarih": "2026-12-30",
-    "cagri": 3,
+    "cagri": 4,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-30T18:35:10Z",
+      "baslik": "Doomsday is here.",
+      "link": "https://www.youtube.com/shorts/vOE8cddjx3Q",
+      "kategori": "film",
+      "sebep": "Video, Marvel Entertainment kanalında yayımlanan ve Avengers: Doomsday filmini tanıtan bir promosyon içeriği olup Marvel evreniyle ilgili bir film fragmanı veya sinematik niteliğinde görünüyor.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-30T18:00:54Z",
       "baslik": "Cyclops and Magneto VS Madelyne Pryor 💥",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/neO-ekrimUk",
       "kategori": "film",
       "sebep": "Marvel resmi kanalında yayınlanan, Avengers: Doomsday filminin vizyon tanıtımını yapan bir film fragmanı/tanıtım videosu.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-17T15:00:54Z",
-      "baslik": "Locked in.",
-      "link": "https://www.youtube.com/shorts/guSBi4FH2tU",
-      "kategori": "film",
-      "sebep": "Marvel kanalında yayımlanan video, yaklaşan Avengers: Doomsday filminin tanıtımına yönelik olup bir film fragmanı/tanıtım klibi niteliğinde görünüyor.",
       "shorts": true
     }
   ]
