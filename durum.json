@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-30T17:00:47Z",
+  "guncelleme": "2026-12-30T18:00:54Z",
   "son_tarama": {
-    "zaman": "2026-12-30T17:00:45Z",
-    "yeni_video": 0,
+    "zaman": "2026-12-30T18:00:50Z",
+    "yeni_video": 1,
     "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-30",
-    "cagri": 2,
+    "cagri": 3,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-30T18:00:54Z",
+      "baslik": "Cyclops and Magneto VS Madelyne Pryor 💥",
+      "link": "https://www.youtube.com/shorts/gHQgzrmnm9c",
+      "kategori": "film",
+      "sebep": "Video, Marvel Animation'ın X-Men '97 dizisinden bir sahneyi gösteren resmi bir tanıtım sinematiği klibi; oynanış, canlı yayın veya yama notu değil.",
+      "shorts": true
+    },
     {
       "zaman": "2026-12-30T16:00:55Z",
       "baslik": "Sam and Bucky ⚔️ John Walker",
@@ -195,14 +203,6 @@
       "link": "https://www.youtube.com/shorts/guSBi4FH2tU",
       "kategori": "film",
       "sebep": "Marvel kanalında yayımlanan video, yaklaşan Avengers: Doomsday filminin tanıtımına yönelik olup bir film fragmanı/tanıtım klibi niteliğinde görünüyor.",
-      "shorts": true
-    },
-    {
-      "zaman": "2026-12-17T02:00:55Z",
-      "baslik": "Avengers: Doomsday 💥 | The Ultimate Showdown | In Cinemas 16 December",
-      "link": "https://www.youtube.com/shorts/HSgtv4LbyxQ",
-      "kategori": "film",
-      "sebep": "Video, Marvel Entertainment kanalından paylaşılan ve 16 Aralık'ta vizyona girecek Avengers: Doomsday filminin resmi fragmanıdır.",
       "shorts": true
     }
   ]
