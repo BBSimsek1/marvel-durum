@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2026-12-31T15:00:50Z",
+  "guncelleme": "2026-12-31T16:00:55Z",
   "son_tarama": {
-    "zaman": "2026-12-31T15:00:49Z",
-    "yeni_video": 0,
-    "claude_cagri": 0,
+    "zaman": "2026-12-31T16:00:51Z",
+    "yeni_video": 1,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2026-12-31",
-    "cagri": 0,
+    "cagri": 1,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
@@ -45,6 +45,14 @@
     }
   ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-31T16:00:55Z",
+      "baslik": "Marvel Super Hero Plans Gone Sideways | Compilation",
+      "link": "https://www.youtube.com/watch?v=waTmUk_D-2k",
+      "kategori": "film",
+      "sebep": "Video, Marvel'ın resmi kanalında yayımlanan, Marvel film ve dizilerinden sahnelerin derlendiği tanıtım amaçlı bir kompilasyondur; oynanış, canlı yayın veya yama notu değildir.",
+      "shorts": false
+    },
     {
       "zaman": "2026-12-30T18:35:10Z",
       "baslik": "Doomsday is here.",
@@ -196,14 +204,6 @@
       "kategori": "film",
       "sebep": "Video, Marvel'ın Avengers: Doomsday filminin sinemalarda vizyonda olduğunu duyuran resmi tanıtım içeriği; oynanış, canlı yayın, yama notu veya sosyal medya klibi değil.",
       "shorts": false
-    },
-    {
-      "zaman": "2026-12-17T17:00:49Z",
-      "baslik": "Prepare for everything.",
-      "link": "https://www.youtube.com/shorts/neO-ekrimUk",
-      "kategori": "film",
-      "sebep": "Marvel resmi kanalında yayınlanan, Avengers: Doomsday filminin vizyon tanıtımını yapan bir film fragmanı/tanıtım videosu.",
-      "shorts": true
     }
   ]
 }
