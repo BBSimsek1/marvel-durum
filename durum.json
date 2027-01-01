@@ -1,8 +1,8 @@
 {
   "proje": "marvel",
-  "guncelleme": "2027-01-01T03:00:42Z",
+  "guncelleme": "2027-01-01T03:52:44Z",
   "son_tarama": {
-    "zaman": "2027-01-01T03:00:42Z",
+    "zaman": "2027-01-01T03:51:57Z",
     "yeni_video": 0,
     "claude_cagri": 0,
     "bekleyen": 0,
@@ -34,14 +34,14 @@
       "id": "UCbBuGaZMd6bN1mxW886u1Gg",
       "fails": 0,
       "durum": "ok",
-      "yontem": "kanal"
+      "yontem": "api"
     },
     {
       "ad": "MARVEL SNAP",
       "id": "UCgsbO683Z1-_FknDdKmyrMA",
       "fails": 0,
       "durum": "ok",
-      "yontem": "kanal"
+      "yontem": "api"
     }
   ],
   "bildirimler": [
