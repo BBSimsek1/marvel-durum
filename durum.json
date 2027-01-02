@@ -1,16 +1,16 @@
 {
   "proje": "marvel",
-  "guncelleme": "2027-01-02T15:00:42Z",
+  "guncelleme": "2027-01-02T16:01:02Z",
   "son_tarama": {
-    "zaman": "2027-01-02T15:00:42Z",
+    "zaman": "2027-01-02T16:00:58Z",
     "yeni_video": 0,
-    "claude_cagri": 0,
+    "claude_cagri": 1,
     "bekleyen": 0,
     "sonuc": "ok"
   },
   "kullanim": {
     "tarih": "2027-01-02",
-    "cagri": 0,
+    "cagri": 1,
     "gunluk_limit": 100,
     "calistirma_limiti": 15
   },
